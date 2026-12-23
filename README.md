@@ -82,7 +82,7 @@ A converted Scout keeps its batteries, frequency and damage.
 
 ## Flying
 
-![fit](gifs/fit.gif)
+![fit](https://images.steamusercontent.com/ugc/15285829642596326490/8591C04FACE71822270A08500B092FC7BF533849/)
 
 | Key | What it does |
 |---|---|
@@ -234,7 +234,7 @@ A damaged drone leaves a thin trail of smoke in flight, thicker the less health 
 
 ## Repair
 
-![repair](gifs/repair.gif)
+![repair](https://images.steamusercontent.com/ugc/16415541121732588832/532B5CB2B47771E3DBE64DB8E293170BC8B3D3A1/)
 
 A damaged drone which made it home can be repaired. You need a screwdriver, any kind, and it is not used up, and Scrap Electronics. No skill is needed. There are three ways:
 
