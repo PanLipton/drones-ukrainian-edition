@@ -8,7 +8,7 @@ A Project Zomboid Build 42 mod: a radio, FPV goggles and drones you really fly. 
 
 ![banner](https://images.steamusercontent.com/ugc/10916821067040850674/07C08C4D971EA4AA4281C2CA8380C8D964CF3095/)
 
-**Contents:** [Getting started](#getting-started) · [Where to look](#where-to-look) · [The drones](#the-drones) · [Fitting parts](#fitting-parts) · [Crafting](#crafting) · [Controller and frequencies](#controller-and-frequencies) · [Flying](#flying) · [Battery](#battery) · [Range and signal](#range-and-signal) · [Bombs and drops](#bombs-and-drops) · [Explosions](#explosions) · [Losing control and crashes](#losing-control-and-crashes) · [Noise](#noise) · [Weather](#weather) · [Being shot down](#being-shot-down) · [Repair](#repair) · [Night vision and thermal](#night-vision-and-thermal) · [Piloting skill](#piloting-skill) · [Multiplayer](#multiplayer) · [Sandbox options](#sandbox-options) · [Compatibility](#compatibility)
+**Contents:** [Getting started](#getting-started) · [Where to look](#where-to-look) · [Magazines](#magazines) · [The drones](#the-drones) · [Fitting parts](#fitting-parts) · [Crafting](#crafting) · [Controller and frequencies](#controller-and-frequencies) · [Flying](#flying) · [Battery](#battery) · [Range and signal](#range-and-signal) · [Bombs and drops](#bombs-and-drops) · [Explosions](#explosions) · [Losing control and crashes](#losing-control-and-crashes) · [Noise](#noise) · [Weather](#weather) · [Being shot down](#being-shot-down) · [Repair](#repair) · [Night vision and thermal](#night-vision-and-thermal) · [Piloting skill](#piloting-skill) · [Multiplayer](#multiplayer) · [Sandbox options](#sandbox-options) · [Compatibility](#compatibility)
 
 ## Getting started
 
@@ -32,7 +32,18 @@ You cannot take off from a vehicle or from underground.
 
 The drop system and both cameras can turn up as ready-made items too. The bigger the drone, the rarer it is.
 
-The magazines **Ukrainian Experience** and **Ukrainian Experience • Advanced Edition** are found in army surplus literature, on electronics store magazine shelves and, rarely, on magazine racks.
+## Magazines
+
+![magazines](img/magazines_en.jpg)
+
+Two magazines teach what you can build for a drone. Read one once and the recipes are yours.
+
+| Magazine | Teaches |
+|---|---|
+| **Ukrainian Experience** | Night vision camera, thermal camera, converting a Scout to FPV drone 7″ |
+| **Ukrainian Experience • Advanced Edition** | Drone drop system |
+
+Both are found in army surplus literature, on electronics store magazine shelves and, rarely, on magazine racks. The second one is rarer. What each recipe needs is in [Crafting](#crafting).
 
 ## The drones
 
@@ -256,7 +267,11 @@ A drone in the air is faintly lit, so you can find it on dark ground and in the 
 
 ## Piloting skill
 
-A skill of its own with 10 levels. A level brings:
+![piloting](img/piloting_en.jpg)
+
+A skill of its own with 10 levels. It is in the character window, on the Skills tab under Drones. Point at a level to see your experience. The skill grows from use: no book or magazine is needed.
+
+A level brings:
 
 - Up to 30% faster flight and 40% faster fitting at level 10.
 - More accurate drops.
