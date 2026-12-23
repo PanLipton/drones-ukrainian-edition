@@ -8,7 +8,7 @@ A Project Zomboid Build 42 mod: a radio, FPV goggles and drones you really fly. 
 
 ![banner](https://images.steamusercontent.com/ugc/16396453963950056707/0F63D9C34CD02E339596D16DF06BF46B766CFA33/)
 
-**Contents:** [Getting started](#getting-started) · [Where to look](#where-to-look) · [The drones](#the-drones) · [Fitting parts](#fitting-parts) · [Crafting](#crafting) · [Controller and frequencies](#controller-and-frequencies) · [Flying](#flying) · [Battery](#battery) · [Range and signal](#range-and-signal) · [Bombs and drops](#bombs-and-drops) · [Explosions](#explosions) · [Losing control and crashes](#losing-control-and-crashes) · [Noise](#noise) · [Weather](#weather) · [Being shot down](#being-shot-down) · [Night vision and thermal](#night-vision-and-thermal) · [Piloting skill](#piloting-skill) · [Multiplayer](#multiplayer) · [Sandbox options](#sandbox-options) · [Compatibility](#compatibility)
+**Contents:** [Getting started](#getting-started) · [Where to look](#where-to-look) · [The drones](#the-drones) · [Fitting parts](#fitting-parts) · [Crafting](#crafting) · [Controller and frequencies](#controller-and-frequencies) · [Flying](#flying) · [Battery](#battery) · [Range and signal](#range-and-signal) · [Bombs and drops](#bombs-and-drops) · [Explosions](#explosions) · [Losing control and crashes](#losing-control-and-crashes) · [Noise](#noise) · [Weather](#weather) · [Being shot down](#being-shot-down) · [Repair](#repair) · [Night vision and thermal](#night-vision-and-thermal) · [Piloting skill](#piloting-skill) · [Multiplayer](#multiplayer) · [Sandbox options](#sandbox-options) · [Compatibility](#compatibility)
 
 ## Getting started
 
@@ -173,6 +173,8 @@ Every explosion in the game, not only from drones, has fire, debris and smoke. I
 
 A blast within 8 m of a flying drone rocks it and jolts the view from its camera. The flight itself does not change.
 
+A blast within 4 m of a flying drone also takes health off it: 100 right at the blast, less the farther it is, height included. Your own drop counts: a bomb let go from 2 or 2.5 m catches the drone it fell from. A wall or a floor in between protects it, a window half as much. Fire and smoke take no health.
+
 Effects can be set to Full, Light or Off in Options → Mods, and the shaking can be switched off there.
 
 ## Losing control and crashes
@@ -207,15 +209,27 @@ The wind leans the drone and carries a hovering one off. Downwind it is up to 15
 
 Aim a firearm at a drone in the air: it gets marked and the shot rolls the game's usual odds, lower for its small size, height and speed. A wall stops the bullet, a window does not.
 
+A weapon in the hand works too, on a drone flying next to you and no higher than 2.5 m: take the combat stance, point at the drone or just beside it and swing. A bat takes about 2 swings, a lighter weapon more. A hanging drone is not missed, a moving one can be.
+
 A drone has 100 health: a pistol takes about 3 hits, a rifle 2, a shotgun 1 or 2. With two batteries a hit has a 20% chance to burn one out instead.
 
 Zombies claw at a drone flying lower than 2 m, if they are not busy chasing somebody. About three blows break it.
+
+A damaged drone leaves a thin trail of smoke in flight, thicker the less health it has. None while it lands or lies on the ground.
+
+## Repair
+
+A damaged drone which made it home can be repaired: right-click it and choose **Repair**, or press the button in its window. You need a screwdriver, any kind, and it is not used up, and Scrap Electronics. No skill is needed.
+
+One Scrap Electronics gives back 35% of the condition and takes 3 s. The character goes on until the drone is whole or the scrap runs out. A drone broken in the air is gone, there is nothing to repair. A burnt-out battery is not repaired either: take it off and put in another one.
 
 ## Night vision and thermal
 
 ![night](https://images.steamusercontent.com/ugc/16765509959110383826/578EF160F58C713634BEC6DE6680B53AC1E5619E/)
 
 Install a camera in the drone window and press **N** in flight. Night vision gives a green picture, thermal a grey one where warm bodies glow. A drone carries one of the two.
+
+A drone in the air is faintly lit, so you can find it on dark ground and in the thermal picture. Only the look: it lights nothing around it. Sandbox Options can switch this off.
 
 ## Piloting skill
 
@@ -272,6 +286,7 @@ The server or world owner can change all of this on the **Drones Ukrainian Editi
 | Explosions leave scorch marks | on |
 | Explosions break windows | on |
 | Night vision and thermal cameras | on |
+| Faint light on a flying drone at night | on |
 | Piloting skill: experience, levels and their bonuses | on |
 | Piloting experience, % | 100 |
 | Flight speed bonus at level 10, % | 30 |
@@ -285,6 +300,8 @@ The server or world owner can change all of this on the **Drones Ukrainian Editi
 | Flying drones can be shot down | on |
 | Zombies claw at low drones | on |
 | Drone health | 100 |
+| Repair: condition one electronics scrap gives back, % | 35 |
+| Damage to a drone from a nearby explosion | 100 |
 | Chance to pierce a battery, % | 20 |
 | Aim penalty per metre of height | 2 |
 
