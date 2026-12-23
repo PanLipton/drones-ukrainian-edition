@@ -1,0 +1,301 @@
+**English** · [Українська](README.uk.md)
+
+# Drones Ukrainian Edition: full guide
+
+A Project Zomboid Build 42 mod: a radio, FPV goggles and drones you really fly. The camera goes with the drone, your body stays behind.
+
+**[Get it in the Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3861357180)**
+
+![banner](https://images.steamusercontent.com/ugc/16396453963950056707/0F63D9C34CD02E339596D16DF06BF46B766CFA33/)
+
+**Contents:** [Getting started](#getting-started) · [Where to look](#where-to-look) · [The drones](#the-drones) · [Fitting parts](#fitting-parts) · [Crafting](#crafting) · [Controller and frequencies](#controller-and-frequencies) · [Flying](#flying) · [Battery](#battery) · [Range and signal](#range-and-signal) · [Bombs and drops](#bombs-and-drops) · [Explosions](#explosions) · [Losing control and crashes](#losing-control-and-crashes) · [Noise](#noise) · [Weather](#weather) · [Being shot down](#being-shot-down) · [Night vision and thermal](#night-vision-and-thermal) · [Piloting skill](#piloting-skill) · [Multiplayer](#multiplayer) · [Sandbox options](#sandbox-options) · [Compatibility](#compatibility)
+
+## Getting started
+
+1. Subscribe to the mod and to [ZombieBuddy](https://steamcommunity.com/sharedfiles/filedetails/?id=3619862853). On the first start ZombieBuddy asks you to allow this mod: without that the camera cannot leave your character.
+2. Find a TX12 radio controller, FPV goggles, a drone and a battery. See [where to look](#where-to-look).
+3. Keep the goggles and the controller in your main inventory, not in a bag.
+4. Right-click the drone, **Inspect**, install a battery. One is enough.
+5. Set the drone on the ground, right-click it, **Launch**. The goggles and the controller go on by themselves.
+6. Press **?** in flight for the help screen.
+
+You cannot take off from a vehicle or from underground.
+
+## Where to look
+
+| Place | Chance |
+|---|---|
+| Army lockers and army storage | the best |
+| Electronics stores | low |
+| Police car trunks and glove boxes | rare |
+| Wardrobes | very rare |
+
+The drop system and both cameras can turn up as ready-made items too. The bigger the drone, the rarer it is.
+
+The magazines **Ukrainian Experience** and **Ukrainian Experience • Advanced Edition** are found in army surplus literature, on electronics store magazine shelves and, rarely, on magazine racks.
+
+## The drones
+
+| Drone | Weight | Top speed, tiles/s | Carries |
+|---|---|---|---|
+| Scout drone | 0.8 | 4 | nothing |
+| FPV drone 7″ | 1 | 7 | 1.6 |
+| FPV drone 15″ | 1.9 | 5 | 4.5 |
+
+The Scout carries nothing but flies the furthest and can hang in the air without a pilot. The two FPV drones carry devices and fall when you let go.
+
+A drone climbs up to 30 m.
+
+## Fitting parts
+
+Right-click a drone, **Inspect**. The window shows its condition, range, flight time, load and every place a part can go. Your character does the work by hand, and everything installed is visible on the model.
+
+| Part | Time | Notes |
+|---|---|---|
+| Battery | 2.5 s | Ordinary game batteries. Two bays, the charge of each is kept |
+| Drop system | 3.5 s | FPV drones only |
+| Camera for the dark | 2 s | One per drone |
+| Bomb, grenade and so on | 1 s | Up to 3 with the drop system, 1 without it |
+
+Times are for a beginner. Taking a part off takes as long.
+
+## Crafting
+
+| Result | You need | Learned from |
+|---|---|---|
+| Night Vision Camera | Camera or High-end Camera, Scrap Electronics, Duct Tape, a surface | Ukrainian Experience |
+| Thermal Camera | Camera or High-end Camera, Scrap Electronics, Duct Tape, a surface | Ukrainian Experience |
+| Scout converted to FPV drone 7″ | the Scout, Scrap Electronics, Duct Tape | Ukrainian Experience |
+| Drone drop system | Scrap Electronics, Wire, a surface | Ukrainian Experience • Advanced Edition |
+
+A converted Scout keeps its batteries, frequency and damage.
+
+## Controller and frequencies
+
+- Every drone has its own frequency, 5645 to 5945 MHz. You can change it in the drone window.
+- The TX12 radio controller hangs on a belt. Take it in your hand, aim and click to open it.
+- Dial a frequency and press **Connect** to fly the drone that answers on it, or **Watch only** to see its camera.
+- **Pair** a drone and the controller remembers it. It keeps 8 drones.
+- The controller shows the charge of the dialled drone and roughly how far it is.
+- A drone lying far away, even beyond the loaded world, can be woken and launched from the controller if the signal reaches it.
+
+## Flying
+
+![fit](https://images.steamusercontent.com/ugc/14495321798658654304/D5CBC259475D8CDCFF214332B1F2331CE5421BBD/)
+
+| Key | What it does |
+|---|---|
+| **W** | Fly forward |
+| **S** | Fly back |
+| **A** | Fly left |
+| **D** | Fly right |
+| **←** | Lean left |
+| **→** | Lean right |
+| **↑** | Climb |
+| **↓** | Descend |
+| **Space** | Drop a device |
+| **End** | Land |
+| **Right mouse button** | Show the trajectory (hold) |
+| **Home** | Camera: drone or lens |
+| **N** | Camera for the dark: on / off |
+| **?** | Help |
+| **Mouse wheel click** | Emergency: drop the control |
+
+- By default **W** always flies up the screen and the nose turns by itself. **Sticks of a real quadcopter** in Options → Mods makes it fly where the nose points.
+- **Home** switches between the view of the drone and the view from its lens.
+- From piloting level 2 a drone takes off from your raised hand. Before that, set it on the ground.
+- **End** lands. It will not land on a sloped roof.
+- While you fly, your character stands still and cannot react. Have somebody watch your back.
+
+### Indoors
+
+A drone flies through doorways, open doors and open or broken windows. Walls, fences, closed doors and ceilings stop it.
+
+![floors](https://images.steamusercontent.com/ugc/17500484501512629574/B0BB1C71802A2865BD9B2FA7174A69354283CB59/)
+
+## Battery
+
+One full battery lasts a hovering drone:
+
+| Drone | Hovering | Full speed |
+|---|---|---|
+| Scout drone | 6:00 min | 2:24 min |
+| FPV drone 7″ | 4:27 min | 1:47 min |
+| FPV drone 15″ | 3:38 min | 1:27 min |
+
+- Two batteries last twice as long.
+- Full speed spends 150% more, a full load 100% more, climbing a little more, a camera for the dark 15% more.
+- A landed drone keeps listening: a full battery lasts 24 game hours. A flat one goes silent.
+- An empty battery in flight means a fall, for the Scout too.
+
+## Range and signal
+
+![link](https://images.steamusercontent.com/ugc/17839618943123488997/D59D34CC037D955A812F46F618C4256DFF540617/)
+
+| What | Effect on range |
+|---|---|
+| Base range | FPV 130 tiles, Scout 150 tiles |
+| Each floor the pilot is above the ground | +40% |
+| Drone 30 m up | +60% |
+| Full load | 50% of the range is left |
+| Each wall, floor or roof between you and the drone | −10% |
+| Window or doorway on the way | about half of a wall |
+| Drone underground | no signal |
+
+The loaded world is a ceiling of its own: about 128 tiles at 1920x1080, 80 at 1280x720, 68 in multiplayer.
+
+Near the edge of the range the picture starts to freeze. Past it the link breaks and the drone falls.
+
+## Bombs and drops
+
+![drop](https://images.steamusercontent.com/ugc/17073809141325446825/9C49C8BCBB1B6BC634A222B661851B00A4D867F2/)
+
+Anything that burns, bangs, smokes or makes noise can go under an FPV drone: pipe and aerosol bombs, Molotovs, traps, smoke, firecrackers, noise makers and grenades from other mods. The weight it can carry is in [the table](#the-drones).
+
+- **With the drop system** up to 3 devices, **Space** lets one go, the drone comes back.
+- **Without it** one device, and the drone is lost with it.
+
+![mp_strike](https://images.steamusercontent.com/ugc/16130936606974751177/FD309908BB8CEDD75B83F85AA977261412FF802A/)
+
+A device keeps the speed of the drone and falls longer from higher up, so aim ahead. On the ground it behaves as if thrown: plain ones go off, timers count down, sensors and remotes wait.
+
+![bombs](https://images.steamusercontent.com/ugc/11652842461511665125/351FB0D7539282AFF73990BCE5A2125687CF61A0/)
+
+### Accuracy and trajectory
+
+A beginner's drop can miss by up to 1.2 tiles from 15 m. A lower drop misses less. The error shrinks with the piloting skill and is gone at level 10.
+
+From piloting level 3 hold **Right mouse button** to see where a device would fall. The drone flies 35% slower meanwhile.
+
+## Explosions
+
+Every explosion in the game, not only from drones, has fire, debris and smoke. It leaves scorch marks and breaks windows nearby.
+
+A blast within 8 m of a flying drone rocks it and jolts the view from its camera. The flight itself does not change.
+
+Effects can be set to Full, Light or Off in Options → Mods, and the shaking can be switched off there.
+
+## Losing control and crashes
+
+![fall](https://images.steamusercontent.com/ugc/15809495445417795501/809566D32BDAD0EFBA68B7F111738A54827E9E29/)
+
+**Mouse wheel click** drops the control at once. A wound does the same, and so does taking off the goggles or putting the controller away.
+
+- The **Scout** stays in the air until its battery is empty. Dial its frequency and take it back. A friend with a TX12 radio controller can take it too.
+- An **FPV drone** falls.
+
+![hover](https://images.steamusercontent.com/ugc/17755170080513146438/E93977C0AE25854E2E75F0E3C3F52CD17A999B7C/)
+
+| Fall from | Chance to break |
+|---|---|
+| 5 m | 28% |
+| 10 m | 63% |
+| 15 m and higher | 96% |
+
+A broken drone is gone with everything on it, and its devices scatter and go off. One that survives lies where it fell, ready to be picked up.
+
+## Noise
+
+- Zombies hear a low drone up to 25 tiles away. A fast one is louder, a high one quieter.
+- You hear the rotors up to 90 tiles away.
+
+## Weather
+
+The wind leans the drone and carries a hovering one off. Downwind it is up to 15% faster, upwind slower. Rain and snow make it stronger. There is no wind indoors or under a roof, and it is weak right above the ground.
+
+## Being shot down
+
+Aim a firearm at a drone in the air: it gets marked and the shot rolls the game's usual odds, lower for its small size, height and speed. A wall stops the bullet, a window does not.
+
+A drone has 100 health: a pistol takes about 3 hits, a rifle 2, a shotgun 1 or 2. With two batteries a hit has a 20% chance to burn one out instead.
+
+Zombies claw at a drone flying lower than 2 m, if they are not busy chasing somebody. About three blows break it.
+
+## Night vision and thermal
+
+![night](https://images.steamusercontent.com/ugc/16765509959110383826/578EF160F58C713634BEC6DE6680B53AC1E5619E/)
+
+Install a camera in the drone window and press **N** in flight. Night vision gives a green picture, thermal a grey one where warm bodies glow. A drone carries one of the two.
+
+## Piloting skill
+
+A skill of its own with 10 levels. A level brings:
+
+- Up to 30% faster flight and 40% faster fitting at level 10.
+- More accurate drops.
+- Level 2: take off from the hand.
+- Level 3: trajectory sense.
+
+| Experience for | Amount |
+|---|---|
+| A zombie killed by your drone's bomb | 10 |
+| A player | 30 |
+| An animal | 4 |
+| Building a camera | 10 |
+| Building a drop system | 8 |
+| First time a part goes into a place on a drone | 3 |
+| Every 50 tiles flown | 1 |
+
+Police officers start at level 1, veterans at level 2.
+
+## Multiplayer
+
+![mp_watch](https://images.steamusercontent.com/ugc/15156063358405099319/EEBC07BCEE2312CEA32BFB05031C77CB96DB1D4B/)
+
+Anyone with goggles can dial a drone's frequency and watch, only the pilot steers.
+
+![mp_relay](https://images.steamusercontent.com/ugc/10747202021694513899/23CB65C179ECF2EFE2580CB97644453F0A02BAC0/)
+
+Let go of a Scout, and a friend with a controller can take it over in the air.
+
+## Sandbox options
+
+The server or world owner can change all of this on the **Drones Ukrainian Edition** page.
+
+| Option | Default |
+|---|---|
+| FPV drone range in tiles | 130 |
+| Scout range in tiles | 150 |
+| Standby: game hours a landed drone waits on a full battery (0 = no drain) | 24 |
+| Range left with a full load, % | 50 |
+| Extra range per floor of the pilot, % | 40 |
+| Extra range with the drone 30 m up, % | 60 |
+| Range lost to every wall or roof on the way, % (0 = walls do not matter) | 10 |
+| Hover time of a Scout on one battery, real minutes | 6 |
+| Extra battery drain with a full load, % | 100 |
+| Extra battery drain at full speed, % | 150 |
+| Zombies hear a low drone, tiles (0: they do not) | 25 |
+| You hear the rotors, tiles (0: silent) | 90 |
+| Wind and rain pushing drones, % (0 = off) | 100 |
+| Allow payloads | on |
+| Spawn equipment in loot | on |
+| Explosions leave scorch marks | on |
+| Explosions break windows | on |
+| Night vision and thermal cameras | on |
+| Piloting skill: experience, levels and their bonuses | on |
+| Piloting experience, % | 100 |
+| Flight speed bonus at level 10, % | 30 |
+| Fitting speed bonus at level 10, % | 40 |
+| Drop error of a beginner from 15 m, tiles (0: drops never miss) | 1.2 |
+| Part of the drop error gone at level 10, % | 100 |
+| Trajectory sense (hold aim in flight) | From a piloting level |
+| Piloting level for trajectory sense | 3 |
+| Slower flight while the trajectory is shown, % | 35 |
+| Piloting XP multiplier (used when the global multiplier is off) | 1.0 |
+| Flying drones can be shot down | on |
+| Zombies claw at low drones | on |
+| Drone health | 100 |
+| Chance to pierce a battery, % | 20 |
+| Aim penalty per metre of height | 2 |
+
+## Compatibility
+
+- Build 42.23 and newer, needs ZombieBuddy.
+- Multiplayer: tested with two players on a local server. The cameras for the dark, the blast shake and the piloting skill are tested only in single player.
+- Works in existing saves. New loot appears in places you have not opened yet.
+
+---
+
+Questions and ideas: write in the comments on the [Steam page](https://steamcommunity.com/sharedfiles/filedetails/?id=3861357180). The mod is free: [support it on Ko-fi](https://ko-fi.com/panlipton).
+
+Made in Ukraine by PanLipton 💙💛
