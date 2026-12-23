@@ -113,6 +113,12 @@ A drone flies through doorways, open doors and open or broken windows. Walls, fe
 
 ![floors](https://images.steamusercontent.com/ugc/10135918243005302678/2314F8238893649519867A4966B9EA5AF02FA0AB/)
 
+![window](https://images.steamusercontent.com/ugc/15629858950019818490/95E0ADBC53C0CDC47C7E3BEAB22D162CEAAC2971/)
+
+![window_drop](https://images.steamusercontent.com/ugc/9423490682127363161/0CD3E261A49C93BCB0B17760FCA111DB8A07A1D6/)
+
+![window_home](https://images.steamusercontent.com/ugc/15183106945429223042/113D9767D39C8A16041CD20CC9EEE161D1C8906C/)
+
 ## Battery
 
 One full battery lasts a hovering drone:
@@ -163,6 +169,8 @@ A device keeps the speed of the drone and falls longer from higher up, so aim ah
 
 ### Accuracy and trajectory
 
+![aim](https://images.steamusercontent.com/ugc/10628815195951851696/6945F81FBF4A6C531A16B17B4F3ED16EBD9F36A1/)
+
 A beginner's drop can miss by up to 1.2 tiles from 15 m. A lower drop misses less. The error shrinks with the piloting skill and is gone at level 10.
 
 From piloting level 3 hold **Right mouse button** to see where a device would fall. The drone flies 35% slower meanwhile.
@@ -170,6 +178,8 @@ From piloting level 3 hold **Right mouse button** to see where a device would fa
 ## Explosions
 
 Every explosion in the game, not only from drones, has fire, debris and smoke. It leaves scorch marks and breaks windows nearby.
+
+An explosion right by a tall metal fence, within 1.5 m of it, bends it away by one of the game's own stages: wire, bar and divider fences. One grenade only tilts it. More of them lean it further, up to stage 2 of 3, and only at 3 does the fence come down. Wooden fences and walls stay as they are.
 
 A blast within 8 m of a flying drone rocks it and jolts the view from its camera. The flight itself does not change.
 
@@ -203,9 +213,13 @@ A broken drone is gone with everything on it, and its devices scatter and go off
 
 ## Weather
 
+![weather](https://images.steamusercontent.com/ugc/10464492025714611095/71FAB2CF14638B59DD41CB404F7DBEE5B3EE7034/)
+
 The wind leans the drone and carries a hovering one off. Downwind it is up to 15% faster, upwind slower. Rain and snow make it stronger. There is no wind indoors or under a roof, and it is weak right above the ground.
 
 ## Being shot down
+
+![defend](https://images.steamusercontent.com/ugc/14423877412562540285/8DCDB08EE23FEB3B3559B9253960E2B8748DE4B0/)
 
 Aim a firearm at a drone in the air: it gets marked and the shot rolls the game's usual odds, lower for its small size, height and speed. A wall stops the bullet, a window does not.
 
@@ -218,6 +232,8 @@ Zombies claw at a drone flying lower than 2 m, if they are not busy chasing some
 A damaged drone leaves a thin trail of smoke in flight, thicker the less health it has. None while it lands or lies on the ground.
 
 ## Repair
+
+![repair](https://images.steamusercontent.com/ugc/12052702772412928096/90E4D90F7DC8697D1A15191D414FE75BAE43A4DA/)
 
 A damaged drone which made it home can be repaired: right-click it and choose **Repair**, or press the button in its window. You need a screwdriver, any kind, and it is not used up, and Scrap Electronics. No skill is needed.
 
@@ -285,6 +301,7 @@ The server or world owner can change all of this on the **Drones Ukrainian Editi
 | Spawn equipment in loot | on |
 | Explosions leave scorch marks | on |
 | Explosions break windows | on |
+| Explosions bend metal fences | 2 |
 | Night vision and thermal cameras | on |
 | Faint light on a flying drone at night | on |
 | Piloting skill: experience, levels and their bonuses | on |
