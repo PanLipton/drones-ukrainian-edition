@@ -222,6 +222,8 @@ A broken drone is gone with everything on it, and its devices scatter and go off
 
 - Zombies hear a low drone up to 25 tiles away. A fast one is louder, a high one quieter.
 - You hear the rotors up to 90 tiles away.
+- Each drone has its own voice. The rotors spin up before it climbs; touch the controls and it leaves at once.
+- It is loudest taking off, moving and climbing. Hovering is quieter, coming down quieter still, and after landing the motors wind down.
 
 ## Weather
 
