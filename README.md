@@ -6,7 +6,7 @@ A Project Zomboid Build 42 mod: a radio, FPV goggles and drones you really fly. 
 
 **[Get it in the Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3861357180)**
 
-![banner](https://images.steamusercontent.com/ugc/16396453963950056707/0F63D9C34CD02E339596D16DF06BF46B766CFA33/)
+![banner](https://images.steamusercontent.com/ugc/10916821067040850674/07C08C4D971EA4AA4281C2CA8380C8D964CF3095/)
 
 **Contents:** [Getting started](#getting-started) · [Where to look](#where-to-look) · [The drones](#the-drones) · [Fitting parts](#fitting-parts) · [Crafting](#crafting) · [Controller and frequencies](#controller-and-frequencies) · [Flying](#flying) · [Battery](#battery) · [Range and signal](#range-and-signal) · [Bombs and drops](#bombs-and-drops) · [Explosions](#explosions) · [Losing control and crashes](#losing-control-and-crashes) · [Noise](#noise) · [Weather](#weather) · [Being shot down](#being-shot-down) · [Repair](#repair) · [Night vision and thermal](#night-vision-and-thermal) · [Piloting skill](#piloting-skill) · [Multiplayer](#multiplayer) · [Sandbox options](#sandbox-options) · [Compatibility](#compatibility)
 
@@ -81,7 +81,7 @@ A converted Scout keeps its batteries, frequency and damage.
 
 ## Flying
 
-![fit](https://images.steamusercontent.com/ugc/14495321798658654304/D5CBC259475D8CDCFF214332B1F2331CE5421BBD/)
+![fit](https://images.steamusercontent.com/ugc/17719014610604802525/C50B20749421CBDBAAC1150182A12FB6350DE0E1/)
 
 | Key | What it does |
 |---|---|
@@ -111,7 +111,7 @@ A converted Scout keeps its batteries, frequency and damage.
 
 A drone flies through doorways, open doors and open or broken windows. Walls, fences, closed doors and ceilings stop it.
 
-![floors](https://images.steamusercontent.com/ugc/17500484501512629574/B0BB1C71802A2865BD9B2FA7174A69354283CB59/)
+![floors](https://images.steamusercontent.com/ugc/10135918243005302678/2314F8238893649519867A4966B9EA5AF02FA0AB/)
 
 ## Battery
 
@@ -130,7 +130,7 @@ One full battery lasts a hovering drone:
 
 ## Range and signal
 
-![link](https://images.steamusercontent.com/ugc/17839618943123488997/D59D34CC037D955A812F46F618C4256DFF540617/)
+![link](https://images.steamusercontent.com/ugc/13973091448102211975/220F74E5F5B634839389A0B45504C68B247C9B25/)
 
 | What | Effect on range |
 |---|---|
@@ -148,18 +148,18 @@ Near the edge of the range the picture starts to freeze. Past it the link breaks
 
 ## Bombs and drops
 
-![drop](https://images.steamusercontent.com/ugc/17073809141325446825/9C49C8BCBB1B6BC634A222B661851B00A4D867F2/)
+![drop](https://images.steamusercontent.com/ugc/17308722592703914631/3A018E7CFE8CCEE1949C3C8FF79E53A1E1686CBC/)
 
 Anything that burns, bangs, smokes or makes noise can go under an FPV drone: pipe and aerosol bombs, Molotovs, traps, smoke, firecrackers, noise makers and grenades from other mods. The weight it can carry is in [the table](#the-drones).
 
 - **With the drop system** up to 3 devices, **Space** lets one go, the drone comes back.
 - **Without it** one device, and the drone is lost with it.
 
-![mp_strike](https://images.steamusercontent.com/ugc/16130936606974751177/FD309908BB8CEDD75B83F85AA977261412FF802A/)
+![mp_strike](https://images.steamusercontent.com/ugc/11196670433759015914/65E0B0B1B8ED16E834B2258D25F3C3B52E31F14D/)
 
 A device keeps the speed of the drone and falls longer from higher up, so aim ahead. On the ground it behaves as if thrown: plain ones go off, timers count down, sensors and remotes wait.
 
-![bombs](https://images.steamusercontent.com/ugc/11652842461511665125/351FB0D7539282AFF73990BCE5A2125687CF61A0/)
+![bombs](https://images.steamusercontent.com/ugc/17418346237653841891/8FBB57B6A7A66F9D496037E4A3A64D6673D02544/)
 
 ### Accuracy and trajectory
 
@@ -179,14 +179,14 @@ Effects can be set to Full, Light or Off in Options → Mods, and the shaking ca
 
 ## Losing control and crashes
 
-![fall](https://images.steamusercontent.com/ugc/15809495445417795501/809566D32BDAD0EFBA68B7F111738A54827E9E29/)
+![fall](https://images.steamusercontent.com/ugc/16240626429876033312/1428AC00DC16E480AEBBDC8DC122AEA427136DA8/)
 
 **Mouse wheel click** drops the control at once. A wound does the same, and so does taking off the goggles or putting the controller away.
 
 - The **Scout** stays in the air until its battery is empty. Dial its frequency and take it back. A friend with a TX12 radio controller can take it too.
 - An **FPV drone** falls.
 
-![hover](https://images.steamusercontent.com/ugc/17755170080513146438/E93977C0AE25854E2E75F0E3C3F52CD17A999B7C/)
+![hover](https://images.steamusercontent.com/ugc/16185667701674691448/9572CA57EFD4A4A7FE0C7969D1312EE9A9139FA4/)
 
 | Fall from | Chance to break |
 |---|---|
@@ -225,7 +225,7 @@ One Scrap Electronics gives back 35% of the condition and takes 3 s. The charact
 
 ## Night vision and thermal
 
-![night](https://images.steamusercontent.com/ugc/16765509959110383826/578EF160F58C713634BEC6DE6680B53AC1E5619E/)
+![night](https://images.steamusercontent.com/ugc/13774911025082037733/5AC5E965A2891C5CB2DEDA5BB861ACE9334DCA8A/)
 
 Install a camera in the drone window and press **N** in flight. Night vision gives a green picture, thermal a grey one where warm bodies glow. A drone carries one of the two.
 
@@ -254,11 +254,11 @@ Police officers start at level 1, veterans at level 2.
 
 ## Multiplayer
 
-![mp_watch](https://images.steamusercontent.com/ugc/15156063358405099319/EEBC07BCEE2312CEA32BFB05031C77CB96DB1D4B/)
+![mp_watch](https://images.steamusercontent.com/ugc/12900056839093613829/A667ED3827F70683DB46BA8A93F78EE0A5EAE95F/)
 
 Anyone with goggles can dial a drone's frequency and watch, only the pilot steers.
 
-![mp_relay](https://images.steamusercontent.com/ugc/10747202021694513899/23CB65C179ECF2EFE2580CB97644453F0A02BAC0/)
+![mp_relay](https://images.steamusercontent.com/ugc/10500193817677393768/6FF4245964B3076DD7D5DA26F58552389E996403/)
 
 Let go of a Scout, and a friend with a controller can take it over in the air.
 
