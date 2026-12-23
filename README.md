@@ -67,6 +67,7 @@ Times are for a beginner. Taking a part off takes as long.
 | Thermal Camera | Camera or High-end Camera, Scrap Electronics, Duct Tape, a surface | Ukrainian Experience |
 | Scout converted to FPV drone 7″ | the Scout, Scrap Electronics, Duct Tape | Ukrainian Experience |
 | Drone drop system | Scrap Electronics, Wire, a surface | Ukrainian Experience • Advanced Edition |
+| A repaired drone ([Repair](#repair)) | the damaged drone, Scrap Electronics, a screwdriver | known from the start |
 
 A converted Scout keeps its batteries, frequency and damage.
 
@@ -81,7 +82,7 @@ A converted Scout keeps its batteries, frequency and damage.
 
 ## Flying
 
-![fit](https://images.steamusercontent.com/ugc/17719014610604802525/C50B20749421CBDBAAC1150182A12FB6350DE0E1/)
+![fit](gifs/fit.gif)
 
 | Key | What it does |
 |---|---|
@@ -233,11 +234,17 @@ A damaged drone leaves a thin trail of smoke in flight, thicker the less health 
 
 ## Repair
 
-![repair](https://images.steamusercontent.com/ugc/12052702772412928096/90E4D90F7DC8697D1A15191D414FE75BAE43A4DA/)
+![repair](gifs/repair.gif)
 
-A damaged drone which made it home can be repaired: right-click it and choose **Repair**, or press the button in its window. You need a screwdriver, any kind, and it is not used up, and Scrap Electronics. No skill is needed.
+A damaged drone which made it home can be repaired. You need a screwdriver, any kind, and it is not used up, and Scrap Electronics. No skill is needed. There are three ways:
 
-One Scrap Electronics gives back 35% of the condition and takes 3 s. The character goes on until the drone is whole or the scrap runs out. A drone broken in the air is gone, there is nothing to repair. A burnt-out battery is not repaired either: take it off and put in another one.
+- **Repair** in the drone window.
+- Right-click the drone, in the inventory or on the ground, **Repair**.
+- The crafting menu, **Repair a Drone**.
+
+**Repair** is there on a whole drone too, greyed out. The crafting recipe takes one Scrap Electronics at a time.
+
+One Scrap Electronics gives back 35% of the condition and takes 3 s. From the window or the right-click menu the character goes on until the drone is whole or the scrap runs out. A drone broken in the air is gone, there is nothing to repair. A burnt-out battery is not repaired either: take it off and put in another one.
 
 ## Night vision and thermal
 
