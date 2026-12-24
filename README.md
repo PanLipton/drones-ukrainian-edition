@@ -349,7 +349,7 @@ The server or world owner can change all of this on the **Drones Ukrainian Editi
 ## Compatibility
 
 - Build 42.23 and newer, needs ZombieBuddy.
-- Multiplayer: tested with two players on a local server. The cameras for the dark, the blast shake and the piloting skill are tested only in single player.
+- Multiplayer: the mod has no player limit. Tested with two players on a local server, not yet on a big one. The cameras for the dark, the blast shake and the piloting skill are tested only in single player.
 - Works in existing saves. New loot appears in places you have not opened yet.
 
 ---
