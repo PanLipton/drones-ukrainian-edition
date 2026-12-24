@@ -1,4 +1,4 @@
-[English](README.md) · **Українська**
+[English](README.md) · **Українська** · [中文](README.zh.md)
 
 # Drones Ukrainian Edition: повний посібник
 
