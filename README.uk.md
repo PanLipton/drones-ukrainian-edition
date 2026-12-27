@@ -94,7 +94,7 @@
 
 ## Політ
 
-![fit](https://images.steamusercontent.com/ugc/15194117482272107942/3396E3D1E823ED6B3E8B000DEB58F90AEF5EF578/)
+![fit](https://images.steamusercontent.com/ugc/13839362217386788241/3396E3D1E823ED6B3E8B000DEB58F90AEF5EF578/)
 
 | Клавіша | Що робить |
 |---|---|
@@ -128,13 +128,13 @@
 
 Літати всередині можна і у ванілі, і з [Project Viewpoint](#сумісність). Ванільна картинка показує кімнати згори, як і сама гра, а Viewpoint зсередини у 3D.
 
-![floors](https://images.steamusercontent.com/ugc/18372407262909127185/447CB798A0A29091E4C6775084EFB2F0199F9BA0/)
+![floors](https://images.steamusercontent.com/ugc/16098433551224862958/447CB798A0A29091E4C6775084EFB2F0199F9BA0/)
 
-![window](https://images.steamusercontent.com/ugc/14390544333747877039/FB87B4A159DC7ED28C306D99CA25BCCF898571CE/)
+![window](https://images.steamusercontent.com/ugc/16097292712112456276/FB87B4A159DC7ED28C306D99CA25BCCF898571CE/)
 
-![window_drop](https://images.steamusercontent.com/ugc/9391931900399946246/C5459253BD1302550734CA58F198BF4D7938F894/)
+![window_drop](https://images.steamusercontent.com/ugc/14804471894142590324/C5459253BD1302550734CA58F198BF4D7938F894/)
 
-![window_home](https://images.steamusercontent.com/ugc/11873515814132961415/CABD3B8B0AA89E173569D88C1EB427539FF5B8AE/)
+![window_home](https://images.steamusercontent.com/ugc/17544957241708729741/CABD3B8B0AA89E173569D88C1EB427539FF5B8AE/)
 
 ## Керування
 
@@ -216,7 +216,7 @@
 
 ## Дальність і зв'язок
 
-![link](https://images.steamusercontent.com/ugc/16092048048634872723/C1173CAE549F41BE4BF3B924A944040A66B4B72C/)
+![link](https://images.steamusercontent.com/ugc/14218404255589367662/C1173CAE549F41BE4BF3B924A944040A66B4B72C/)
 
 | Що | Як впливає на дальність |
 |---|---|
@@ -234,22 +234,22 @@
 
 ## Бомби та скид
 
-![drop](https://images.steamusercontent.com/ugc/10222981264359387066/A589319567892F6EA9D9DC65E3BE3A5DDC0056E3/)
+![drop](https://images.steamusercontent.com/ugc/12911223826356792545/A589319567892F6EA9D9DC65E3BE3A5DDC0056E3/)
 
 Під FPV-дрон можна почепити все, що горить, вибухає, димить чи шумить: трубні й аерозольні бомби, молотови, пастки, дим, петарди, шумові пристрої та гранати з інших модів. Скільки ваги він підніме, є [в таблиці](#дрони).
 
 - **Із системою скидання** до 3 пристроїв, **Пробіл** скидає по одному, дрон повертається.
 - **Без неї** один пристрій, і дрон пропадає разом із ним.
 
-![mp_strike](https://images.steamusercontent.com/ugc/16774472777152652706/84D06839934BDB56C553DB035289FA7A83DB713A/)
+![mp_strike](https://images.steamusercontent.com/ugc/12396989818719641251/84D06839934BDB56C553DB035289FA7A83DB713A/)
 
 Пристрій зберігає швидкість дрона і з більшої висоти падає довше, тож цілься з випередженням. На землі поводиться як кинутий: звичайний вибухає, таймер відраховує, сенсор і дистанційний чекають.
 
-![bombs](https://images.steamusercontent.com/ugc/17627003326804715338/CB3D6DB4A69FB1930B913407DAD35804270EA4D3/)
+![bombs](https://images.steamusercontent.com/ugc/12196484581686572002/CB3D6DB4A69FB1930B913407DAD35804270EA4D3/)
 
 ### Точність і траєкторія
 
-![aim](https://images.steamusercontent.com/ugc/13660826156690791024/3DCCACC23DFBE1E3F052BA89238956205ABF3FA9/)
+![aim](https://images.steamusercontent.com/ugc/11175046487336966734/3DCCACC23DFBE1E3F052BA89238956205ABF3FA9/)
 
 Новачок із 15 м може схибити на 1.2 клітинки. З меншої висоти похибка менша. Вона зменшується з пілотуванням і зникає на 10 рівні.
 
@@ -277,14 +277,14 @@
 
 ## Втрата керування та падіння
 
-![fall](https://images.steamusercontent.com/ugc/11439818561005050436/0BBB1CEAECE7AF3023F7B632E15BDE7500E88CAD/)
+![fall](https://images.steamusercontent.com/ugc/9347917688077619581/0BBB1CEAECE7AF3023F7B632E15BDE7500E88CAD/)
 
 **Колесико миші** миттєво кидає керування. Так само діє поранення, зняті окуляри чи прибраний пульт.
 
 - **Розвідник** лишається в повітрі, доки є заряд. Набери його частоту і забери. Друг із пультом теж може.
 - **FPV-дрон** падає.
 
-![hover](https://images.steamusercontent.com/ugc/16878265707609170478/4D8956F81DEC924377EB5E5EBB1D02368559F5B4/)
+![hover](https://images.steamusercontent.com/ugc/11939569093418606629/4D8956F81DEC924377EB5E5EBB1D02368559F5B4/)
 
 | Падіння з | Шанс розбитися |
 |---|---|
@@ -307,13 +307,13 @@
 
 ## Погода
 
-![weather](https://images.steamusercontent.com/ugc/11641719982092363580/CEDD1A82F14E7E82D3CC62EB591F555ADE021515/)
+![weather](https://images.steamusercontent.com/ugc/13288336835852424809/CEDD1A82F14E7E82D3CC62EB591F555ADE021515/)
 
 Вітер хилить дрон і зносить той, що висить. За вітром летиш швидше, проти повільніше, різниця до 15%. Дощ і сніг посилюють вітер. У приміщенні та під дахом вітру немає, біля самої землі він слабкий.
 
 ## Дрон можна збити
 
-![defend](https://images.steamusercontent.com/ugc/16812281129441463682/AF4A664A94465AEFAAFDCF018E8731AD93B60201/)
+![defend](https://images.steamusercontent.com/ugc/11780220945307385911/AF4A664A94465AEFAAFDCF018E8731AD93B60201/)
 
 У Project Viewpoint затисни праву кнопку миші й наведи приціл на дрон. Лівою кнопкою стріляй або вдар зброєю, якщо дрон летить достатньо близько. Іскри покажуть влучання.
 
@@ -329,7 +329,7 @@
 
 ## Ремонт
 
-![repair](https://images.steamusercontent.com/ugc/10683123589388412422/C48974EF6160D595DBE176EA9F94FC909CD044B5/)
+![repair](https://images.steamusercontent.com/ugc/16969688050553337826/C48974EF6160D595DBE176EA9F94FC909CD044B5/)
 
 Пошкоджений дрон, який дістався додому, можна відремонтувати. Потрібні будь-яка викрутка (вона не витрачається) й електронні запчастини. Навичка не потрібна. Є три способи:
 
@@ -343,7 +343,7 @@
 
 ## Нічна камера й тепловізор
 
-![night](https://images.steamusercontent.com/ugc/18204947065622916869/337B5C0D050A91D65EADFFE21FCC81B30ED47501/)
+![night](https://images.steamusercontent.com/ugc/12262375614150987918/337B5C0D050A91D65EADFFE21FCC81B30ED47501/)
 
 Встанови камеру у вікні дрона й натисни **N** у польоті. Нічна дає зелену картинку, тепловізор сіру, де світяться теплі тіла. На дроні може бути лише одна з двох.
 
@@ -376,11 +376,11 @@
 
 ## Мультиплеєр
 
-![mp_watch](https://images.steamusercontent.com/ugc/14281920718526658362/036D243686E636B159EA6879F98159FF77AF426E/)
+![mp_watch](https://images.steamusercontent.com/ugc/12843830413111597811/036D243686E636B159EA6879F98159FF77AF426E/)
 
 Будь-хто в окулярах може набрати частоту дрона й дивитися, керує лише пілот.
 
-![mp_relay](https://images.steamusercontent.com/ugc/12925932211809133164/232B350EB0AA577ABC5F6549A4B8AFDC71AE08F1/)
+![mp_relay](https://images.steamusercontent.com/ugc/9685692607715110925/232B350EB0AA577ABC5F6549A4B8AFDC71AE08F1/)
 
 Відпусти розвідника, і друг зі своїм пультом підхопить його в повітрі.
 

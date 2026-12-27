@@ -96,7 +96,7 @@ Scout drone（侦察无人机）不能挂载任何东西，但飞得最远，没
 
 ## 飞行
 
-![fit](https://images.steamusercontent.com/ugc/15279314943699169566/467ADF8307688E5061246CE7D019A5E61AA85A8E/)
+![fit](https://images.steamusercontent.com/ugc/11559673856527672916/467ADF8307688E5061246CE7D019A5E61AA85A8E/)
 
 | 按键 | 作用 |
 |---|---|
@@ -130,13 +130,13 @@ Scout drone（侦察无人机）不能挂载任何东西，但飞得最远，没
 
 无论是原版画面还是 [Project Viewpoint](#兼容性)，都可以在室内飞行。原版画面和游戏本身一样，从上方显示房间；Viewpoint 则从室内以 3D 显示。
 
-![floors](https://images.steamusercontent.com/ugc/17213223182775667402/FB0661FE142C838EC094836CF9D5E47C791BD645/)
+![floors](https://images.steamusercontent.com/ugc/14302428268004696393/FB0661FE142C838EC094836CF9D5E47C791BD645/)
 
-![window](https://images.steamusercontent.com/ugc/10569278802104677383/701A2D6C5982C73CAEF727A28FD487572E1BD228/)
+![window](https://images.steamusercontent.com/ugc/9974773180009730991/701A2D6C5982C73CAEF727A28FD487572E1BD228/)
 
-![window_drop](https://images.steamusercontent.com/ugc/9462825623258842693/3177CD8621F8D1DAC197718D2AACADC9C9429D65/)
+![window_drop](https://images.steamusercontent.com/ugc/15787028726262935580/3177CD8621F8D1DAC197718D2AACADC9C9429D65/)
 
-![window_home](https://images.steamusercontent.com/ugc/15806641425804745459/5D179F1D28A83F91363CAF9318967666E4866760/)
+![window_home](https://images.steamusercontent.com/ugc/17992482114187252281/5D179F1D28A83F91363CAF9318967666E4866760/)
 
 ## 操控
 
@@ -218,7 +218,7 @@ Xbox、PlayStation 5 和 PlayStation 4 手柄插上即可使用，两种操控�
 
 ## 航程和信号
 
-![link](https://images.steamusercontent.com/ugc/18415164674862504062/E66326E968581A56369C1B585C8D29D324C50375/)
+![link](https://images.steamusercontent.com/ugc/14267856873726810843/E66326E968581A56369C1B585C8D29D324C50375/)
 
 | 条件 | 对航程的影响 |
 |---|---|
@@ -236,22 +236,22 @@ Xbox、PlayStation 5 和 PlayStation 4 手柄插上即可使用，两种操控�
 
 ## 炸弹和投掷
 
-![drop](https://images.steamusercontent.com/ugc/17946392963474659597/3122B433189BA40E9D1D541A2EE33942B47B6AF6/)
+![drop](https://images.steamusercontent.com/ugc/10491125745219275558/3122B433189BA40E9D1D541A2EE33942B47B6AF6/)
 
 能烧、能炸、能冒烟或能出声的东西都能挂在 FPV 无人机下面：管状炸弹和气雾炸弹、燃烧瓶、陷阱、烟雾弹、鞭炮、噪音诱饵，以及其他模组的手榴弹。能载多重见[三种无人机](#三种无人机)。
 
 - **有投掷系统**：最多 3 个装置，按 **空格** 投下一个，无人机可以飞回来。
 - **没有投掷系统**：只能带一个装置，无人机跟它一起没了。
 
-![mp_strike](https://images.steamusercontent.com/ugc/10635316153666576462/A142ED3C09F3E53AC489B793C9E74179B8921197/)
+![mp_strike](https://images.steamusercontent.com/ugc/15088834084836763252/A142ED3C09F3E53AC489B793C9E74179B8921197/)
 
 装置带着无人机的速度飞出去，投得越高下落时间越长，所以要提前瞄准。落地后和手扔的一样：普通的直接起爆，定时的开始倒数，感应和遥控的原地等待。
 
-![bombs](https://images.steamusercontent.com/ugc/14316686581641130612/5FF92667E3C456C139A93639D393E7FD7E882D89/)
+![bombs](https://images.steamusercontent.com/ugc/11348112161098016143/5FF92667E3C456C139A93639D393E7FD7E882D89/)
 
 ### 准度和弹道
 
-![aim](https://images.steamusercontent.com/ugc/11286376519142604943/E0424A2CAABD06ED303009FA864B050E16D4E009/)
+![aim](https://images.steamusercontent.com/ugc/13555058974195171504/E0424A2CAABD06ED303009FA864B050E16D4E009/)
 
 新手从 15 米投下，最多可能偏 1.2 格。投得越低偏得越少。偏差随驾驶技能缩小，10 级时完全消失。
 
@@ -279,14 +279,14 @@ Xbox、PlayStation 5 和 PlayStation 4 手柄插上即可使用，两种操控�
 
 ## 失控和坠机
 
-![fall](https://images.steamusercontent.com/ugc/9723912175900783126/0222AB38666C086DD953F959B84912C566A5962C/)
+![fall](https://images.steamusercontent.com/ugc/10819647179956649673/0222AB38666C086DD953F959B84912C566A5962C/)
 
 **点击鼠标滚轮** 立刻放弃控制。受伤、摘下眼镜或收起遥控器也一样。
 
 - **侦察无人机**会留在空中直到电池耗尽。调到它的频率就能重新接管，拿着 TX12 radio controller 的朋友也可以接手。
 - **FPV 无人机**直接坠落。
 
-![hover](https://images.steamusercontent.com/ugc/15247565415299063972/056E2DA4CE1DFC552E30AB6DE9573DC761D43A54/)
+![hover](https://images.steamusercontent.com/ugc/13825959954708490788/056E2DA4CE1DFC552E30AB6DE9573DC761D43A54/)
 
 | 坠落高度 | 摔坏概率 |
 |---|---|
@@ -309,13 +309,13 @@ Xbox、PlayStation 5 和 PlayStation 4 手柄插上即可使用，两种操控�
 
 ## 天气
 
-![weather](https://images.steamusercontent.com/ugc/10681245171332111326/C661230ED12C903E26033463BAEB963511B53571/)
+![weather](https://images.steamusercontent.com/ugc/11275655708115581743/C661230ED12C903E26033463BAEB963511B53571/)
 
 风会让无人机倾斜，并把悬停的无人机吹走。顺风最多快 15%，逆风更慢。雨雪让风更猛。室内和屋顶下没有风，贴近地面时风很弱。
 
 ## 被击落
 
-![defend](https://images.steamusercontent.com/ugc/16786809215333381049/D80C2B59E315242526BFEA71DFDF2152BA719BFF/)
+![defend](https://images.steamusercontent.com/ugc/12944739188561981818/D80C2B59E315242526BFEA71DFDF2152BA719BFF/)
 
 使用 Project Viewpoint 时，按住鼠标右键，将准星对准无人机。点击左键射击，或在距离够近时挥动近战武器。命中时会溅出火花。
 
@@ -331,7 +331,7 @@ Xbox、PlayStation 5 和 PlayStation 4 手柄插上即可使用，两种操控�
 
 ## 修理
 
-![repair](https://images.steamusercontent.com/ugc/12622765873277724583/1731406550A916ED9FBB1F5BBD913783A4A15B1E/)
+![repair](https://images.steamusercontent.com/ugc/18230245062061517013/1731406550A916ED9FBB1F5BBD913783A4A15B1E/)
 
 撑着飞回来的受损无人机可以修理。需要任意一种螺丝刀（不会消耗）和电子废料，不需要任何技能。有三种方法：
 
@@ -345,7 +345,7 @@ Xbox、PlayStation 5 和 PlayStation 4 手柄插上即可使用，两种操控�
 
 ## 夜视和热成像
 
-![night](https://images.steamusercontent.com/ugc/17889602868744281081/E7AEBBD1D1A05352240440CBE26CE1E9DC684F5F/)
+![night](https://images.steamusercontent.com/ugc/12645720130389565844/E7AEBBD1D1A05352240440CBE26CE1E9DC684F5F/)
 
 在无人机窗口里装上相机，飞行中按 **N**。夜视给出绿色画面，热成像给出灰色画面，活物会发亮。一架无人机只能装其中一种。
 
@@ -378,11 +378,11 @@ Xbox、PlayStation 5 和 PlayStation 4 手柄插上即可使用，两种操控�
 
 ## 多人游戏
 
-![mp_watch](https://images.steamusercontent.com/ugc/15208510943577697854/1FCE47E8A69B95F9967F09985821D0A962481180/)
+![mp_watch](https://images.steamusercontent.com/ugc/10393539231004615909/1FCE47E8A69B95F9967F09985821D0A962481180/)
 
 戴眼镜的人都能调到某架无人机的频率观看，只有飞手能操控。
 
-![mp_relay](https://images.steamusercontent.com/ugc/15645723557856088704/745F861FD66E176A879C4F0CC2A388CFAC10C4D8/)
+![mp_relay](https://images.steamusercontent.com/ugc/12922946331126991971/745F861FD66E176A879C4F0CC2A388CFAC10C4D8/)
 
 放开侦察无人机，拿着遥控器的朋友就能在空中接手。
 
