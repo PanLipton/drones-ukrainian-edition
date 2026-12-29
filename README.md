@@ -19,7 +19,7 @@ A Project Zomboid Build 42 mod: a radio, FPV goggles and drones you really fly. 
 5. Set the drone on the ground, right-click it, **Launch**. The goggles and the controller go on by themselves.
 6. Press **?** in flight for the help screen.
 
-You cannot take off from a vehicle or from underground.
+Passengers can launch a drone from a car or camper, out of their window. Drivers and players underground cannot launch.
 
 ## Where to look
 
@@ -115,6 +115,7 @@ A converted Scout keeps its batteries, frequency and damage.
 | **Page Up** | Casual / realistic control |
 | **Mouse wheel click** | Emergency: drop the control |
 
+- **Esc** in flight opens the game's pause menu: in single player the time stops, and Options are there to change keys without landing. The game's pause key (**F2** by default) stops the time too. In multiplayer the menu does not stop anything, and the drone waits while it is open. The game's speed buttons stay in the top right corner, without its clock, and work with the mouse; fast forward speeds up the world, not the drone.
 - There are two controls, casual and realistic, for the keys, a gamepad and a real radio. See [Control](#control). The table above is for the casual one.
 - The **mouse wheel** climbs and descends too, about half a metre a notch: away from you is up (with the realistic control in Project Viewpoint it tilts the camera). It can be switched off in Options → Mods, where a wheel click made while turning can also be ignored (off by default).
 - **Home** switches between the view of the drone and the view from its lens.
@@ -124,7 +125,9 @@ A converted Scout keeps its batteries, frequency and damage.
 
 ### Indoors
 
-A drone flies through doorways, open doors and open or broken windows. Walls, fences, closed doors and ceilings stop it.
+A drone flies through doorways, open doors and open or broken windows. Walls, fences, closed doors and ceilings stop it. Cars and campers are solid up to the roof: climb above it to cross.
+
+Furniture is solid too. The drone flies over a table, a bed or a counter and not through a fridge or a wardrobe. It passes under a table, and it can land on a sofa or a table: it waits there, and you can pick it up or launch it again. With [Project Viewpoint](#compatibility) it takes the shape of the 3D models, so shelves and the space between chair legs are what they look like.
 
 It works in the vanilla view and with [Project Viewpoint](#compatibility) alike. The vanilla view shows the rooms from above, as the game does, Viewpoint shows them from inside in 3D.
 
@@ -136,9 +139,18 @@ It works in the vanilla view and with [Project Viewpoint](#compatibility) alike.
 
 ![window_home](https://images.steamusercontent.com/ugc/15183106945429223042/113D9767D39C8A16041CD20CC9EEE161D1C8906C/)
 
+### Out of a car window
+
+A passenger launches from their own seat, with the car standing or driving.
+
+- The window rolls down by itself and the drone goes out of it. It takes a couple of seconds.
+- It needs piloting level 2, like any launch from the hand.
+- The drone leaves at the speed of the car and keeps it for a moment. Move a stick or press a key and it is yours, otherwise it brakes and hovers. A fast car outruns it.
+- The driver cannot fly.
+
 ## Control
 
-Choose the control in the right-click menu of the controller item, **Drone control...**, or in Options → Mods. **Page Up** changes it in flight. When a flight begins, a card on the left shows what every stick and key does.
+Choose the control in the right-click menu of the controller item, **Drone control...**, or in Options → Mods. **Page Up** changes it in flight. On your very first flight, and on the first one with a new gamepad or radio, a window on the left shows what every stick and key does. At the bottom of the picture there are only the key of the help, **?**, and the control you fly with; the help opens in a window of its own.
 
 | | Casual (default) | Realistic |
 |---|---|---|
@@ -146,7 +158,7 @@ Choose the control in the right-click menu of the controller item, **Drone contr
 | Letting go | It stops | Gamepad and radio: it stays at that angle and flies on, flips too. Mouse: back in the middle of the circle it levels out and glides on. Tilt it back to brake |
 | Top speed | as in [the table](#the-drones) | up to 2.6 times faster |
 | Height | Kept for you | Gamepad and radio: the throttle is the thrust itself. Mouse and keys: kept as far as the motors can, a hard tilt loses it |
-| A fast hit into the ground or a wall | It stops | A crash |
+| A fast hit into the ground, a wall or a vehicle | It stops | A crash |
 | For whom | Everyone | Those who fly real drones or want to learn |
 
 ### Keyboard and mouse
@@ -193,7 +205,9 @@ The table has the Xbox names. With Steam Input on, every gamepad reaches the gam
 
 ### The first flight
 
-The card on the left stays until you have tried every marked row and held each stick. Until then dropping, landing, letting go and changing the control are only tries, and the bomb is safe. The card says how to leave before that.
+The window on the left stays until you have tried every marked row and held each stick. Until then dropping, landing, letting go and changing the control are only tries, and the bomb is safe. The window says how to leave before that.
+
+The window can be dragged. Its cross or **Close** puts it away for good with this controller, and every button is live at once. **Don't show again** puts it away for every controller: tick **Flight hint window** in Options → Mods to bring it back. In Project Viewpoint the cursor is free while the window is open, so the mouse does not look around until it is closed.
 
 ### Input overlay
 
@@ -296,7 +310,7 @@ A broken drone is gone with everything on it, and its devices scatter and go off
 
 ### A bomb goes off on impact
 
-A drone with a bomb which flies hard into the ground, a wall or somebody goes off right there. A landing and a slow bump do nothing, and the first 3 seconds in the air are safe, so you can take off next to yourself. Sandbox Options can switch this off.
+A drone with a bomb which flies hard into the ground, a wall, a vehicle or somebody goes off right there. A landing and a slow bump do nothing, and the first 3 seconds in the air are safe, so you can take off next to yourself. Sandbox Options can switch this off.
 
 ## Noise
 
